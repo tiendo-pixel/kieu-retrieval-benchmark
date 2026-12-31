@@ -1,0 +1,35 @@
+# Crawling & HTML Parsing
+requests
+beautifulsoup4
+lxml
+
+# Data Processing & Utilities
+numpy
+pandas
+pyarrow
+tqdm
+
+# Lexical Retrieval (BM25)
+rank-bm25
+
+# Machine Learning & Scientific Computing
+scipy
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Jupyter Notebook Kernel
+ipykernel
+
+# --- Tùy chọn (bỏ dấu # nếu cần dùng sau này) ---
+# Tách từ tiếng Việt:
+# underthesea
+# pyvi
+#
+# Dense Retrieval / Embedding / Deep Learning (nặng hơn, khuyến nghị bản CPU nếu không có GPU):
+# torch
+# transformers
+# sentence-transformers
+# faiss-cpu
